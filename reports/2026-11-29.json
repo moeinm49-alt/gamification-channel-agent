@@ -1,0 +1,66 @@
+{
+ "started": "2026-11-29T06:30:42+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 96,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 229,
+ "new": 195,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Can motivational behaviours be trained online? Acceptability and effectiveness of a self-determination theory-based interaction training for physical activity professionals.",
+   "reason": "عبارت کلیشه‌ای/اغراق‌آمیز «نکته جالب اینجاست» حذف شود; کلمه‌ی قطعی‌کننده (حتماً، حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  }
+ ],
+ "selected": {
+  "title": "Social comparison via physical activity leaderboards: perceptions, preferences, and implications for physical activity promotion among insufficiently active adults",
+  "url": "https://doi.org/10.1111/aphw.70210",
+  "venue": "Applied Psychology Health and Well-Being",
+  "headline": "🏆 لیدربورد واقعاً حال کم‌تحرک‌ها رو بد می‌کنه؟",
+  "post_chars": 901,
+  "evidence_type": "qualitative study (survey and semi-structured interviews)",
+  "full_text": false
+ },
+ "score": 79.5,
+ "reason": "Examines how insufficiently active adults perceive social comparison and leaderboards, offering critical design nuances.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 41,
+ "button": {
+  "text": "🧠 درس‌های گیمیفیکیشن",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-11-29T06:36:03+00:00",
+ "seconds": 320,
+ "llm_calls": 11
+}
