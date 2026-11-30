@@ -1,0 +1,87 @@
+{
+ "started": "2026-11-30T06:30:50+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 64,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 17,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 81,
+ "new": 61,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "A Qualitative Study of Student Perspectives on Habit-Tracking Apps: Digital Interventions to Facilitate Habit Development",
+   "reason": "این عددها در متن منبع وجود ندارند و باید حذف یا اصلاح شوند: 12"
+  },
+  {
+   "title": "Gamification as political engagement in India",
+   "reason": "طول پست 1077 کاراکتر است و از سقف 1000 بیشتر است؛ کوتاه‌تر بنویس"
+  },
+  {
+   "title": "Gamification in digital branding",
+   "reason": "نویسنده مطلب را رد کرد: The source is an abstract describing a theoretical model and broad proxy metrics without providing specific statistical results, effect sizes, or actionable practical insights that would be valuable for an expert audience."
+  }
+ ],
+ "selected": null,
+ "score": null,
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
+ "image": "none",
+ "status": "no_post",
+ "errors": [],
+ "finished": "2026-11-30T06:38:00+00:00",
+ "seconds": 429,
+ "llm_calls": 17
+}
