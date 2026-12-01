@@ -1,0 +1,82 @@
+{
+ "started": "2026-12-01T06:30:53+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 80,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 18,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 98,
+ "new": 70,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Behavioural Economics in HRM: Nudging Employee Performance and Engagement",
+  "url": "https://doi.org/10.5281/zenodo.23599592",
+  "venue": "Minnesota Journal of Business Law and Entrepreneurship",
+  "headline": "🎯 چرا پاداش مالی همیشه جواب نمیده؟",
+  "post_chars": 775,
+  "evidence_type": "review / conceptual framework",
+  "full_text": false
+ },
+ "score": 74.5,
+ "reason": "Directly explores nudging and behavioral economics for employee performance and engagement.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 43,
+ "button": {
+  "text": "🎯 طراحی اختصاصی",
+  "url": "https://moarek.ir/consulting/"
+ },
+ "finished": "2026-12-01T06:35:47+00:00",
+ "seconds": 294,
+ "llm_calls": 5
+}
