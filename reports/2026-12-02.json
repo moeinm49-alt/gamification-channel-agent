@@ -1,0 +1,97 @@
+{
+ "started": "2026-12-02T06:30:44+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 48,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 8,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 56,
+ "new": 35,
+ "scored": 35,
+ "rejected": [
+  {
+   "title": "SELF-HANDICAPPING IN THE WORKPLACE: PERFORMANCE IMPLICATIONS UTILIZING SELF-DETERMINATION THEORY",
+   "reason": "کلمه‌ی قطعی‌کننده (حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  }
+ ],
+ "selected": {
+  "title": "Self-Determination Theory in Online, Case-Based Law Enforcement Training: Basic Psychological Needs as Predictors of Intrinsic Motivation",
+  "url": "https://doi.org/10.21203/rs.3.rs-11653622/v1",
+  "venue": "",
+  "headline": "🎯 انگیزه در آموزش‌های اجباری چطور شکل می‌گیره؟",
+  "post_chars": 655,
+  "evidence_type": "field study",
+  "full_text": false
+ },
+ "score": 78.5,
+ "reason": "Tackles the tricky corporate problem of sustaining intrinsic motivation during compulsory compliance training.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 44,
+ "button": {
+  "text": "✍️ مقاله‌های کاربردی",
+  "url": "https://moarek.ir/blog/"
+ },
+ "finished": "2026-12-02T06:38:41+00:00",
+ "seconds": 477,
+ "llm_calls": 24
+}
