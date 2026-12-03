@@ -1,1 +1,67 @@
-17:01:01 [زمان‌بندی] پست پژوهشی/تحلیلی: امروز منتشر شده است
+06:31:03 [منبع] OpenAlex: 8 مطلب (0.6s)
+06:31:04 [منبع] Europe PMC: 8 مطلب (0.9s)
+06:31:05 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:18 [منبع] Europe PMC: 8 مطلب (12.9s)
+06:31:18 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:26 [منبع] Europe PMC: 0 مطلب (7.7s)
+06:31:27 [منبع] OpenAlex: 7 مطلب (0.3s)
+06:31:28 [منبع] Europe PMC: 0 مطلب (0.7s)
+06:31:29 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:47 [منبع] Europe PMC: 0 مطلب (17.7s)
+06:31:47 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:48 [منبع] Europe PMC: 1 مطلب (0.7s)
+06:31:49 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:50 [منبع] Europe PMC: 1 مطلب (0.7s)
+06:31:51 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:52 [منبع] Europe PMC: 0 مطلب (0.7s)
+06:31:53 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:54 [منبع] Europe PMC: 3 مطلب (0.7s)
+06:31:54 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:55 [منبع] Europe PMC: 0 مطلب (0.8s)
+06:31:56 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:32:15 [منبع] Europe PMC: 1 مطلب (18.7s)
+06:32:16 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:32:18 [منبع] Europe PMC: 0 مطلب (1.9s)
+06:32:20 [منبع] Crossref: 8 مطلب (1.6s)
+06:32:24 [منبع] Crossref: 8 مطلب (3.3s)
+06:32:25 [منبع] Crossref: 8 مطلب (1.5s)
+06:32:27 [منبع] Crossref: 8 مطلب (1.6s)
+06:32:28 [منبع] Nielsen Norman Group: 20 مطلب (0.3s)
+06:32:29 [منبع] Yu-kai Chou Octalysis: 25 مطلب (0.4s)
+06:32:29 [منبع] MIT Sloan Management Review: 20 مطلب (0.2s)
+06:32:29 [منبع] Duolingo Blog: 15 مطلب (0.1s)
+06:32:35 [مدل] gemini-flash-lite-latest → HTTP 200 (5.8s) 
+06:32:37 [مدل] gemini-flash-lite-latest → HTTP 503 (1.2s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:32:42 [مدل] gemini-3.5-flash-lite → HTTP 200 (5.6s) 
+06:32:55 [مدل] gemini-3.5-flash → HTTP 503 (12.8s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:38 [مدل] gemini-flash-latest → HTTP 503 (43.0s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:40 [مدل] gemini-flash-lite-latest → HTTP 200 (2.3s) 
+06:34:28 [مدل] gemini-3.5-flash → HTTP 503 (47.1s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:31 [مدل] gemini-flash-latest → HTTP 503 (3.3s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:32 [مدل] gemini-flash-lite-latest → HTTP 200 (1.3s) 
+06:34:32 [ویرایش] 3 اصلاح: یکدست‌سازی لحن متن به گفتاری و صمیمی (مانند تغییر «می‌دهد» به «می‌ده»، «است» به «هست» و «نشون‌دهنده است» به «نشون‌دهنده هست»); اصلاح نیم‌فاصله‌ها و علائم نگارشی برای خوانایی بهتر; روان‌سازی عبارت «وجوه واریز شده» به «پول‌های واریزشده» جهت مطابقت با لحن گفتاری
+06:34:33 [مدل] gemini-3.5-flash → HTTP 503 (0.9s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:35:49 [مدل] gemini-flash-latest → HTTP 599 (76.1s) ReadTimeout
+06:35:51 [مدل] gemini-flash-lite-latest → HTTP 200 (2.3s) 
+06:37:07 [مدل] gemini-3.5-flash → HTTP 599 (75.1s) ReadTimeout
+06:38:06 [مدل] gemini-flash-latest → HTTP 503 (59.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:08 [مدل] gemini-flash-lite-latest → HTTP 200 (1.7s) 
+06:38:08 [ویرایش] 3 اصلاح: یکدست‌سازی لحن متن به گفتاری (تبدیل کرده است به کرده، ایجاد کرده است به ایجاد کرده، رسیده است به رسیده، یافته است به یافته، شده باشند به شده باشن، بگیریم).; اصلاح و روان‌تر کردن عبارت‌های عامیانه و ساختارهای جملات برای خوانش راحت‌تر مدیران (مثل تو ازبکستان، پول‌های واریز شده، بیشتر شده).; حفظ دقیق ا
+06:38:36 [مدل] gemini-3.5-flash → HTTP 503 (27.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:37 [مدل] gemini-flash-latest → HTTP 503 (1.4s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:38 [مدل] gemini-flash-lite-latest → HTTP 503 (1.3s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:40 [مدل] gemini-3.5-flash-lite → HTTP 200 (1.8s) 
+06:38:42 [مدل] gemini-3.5-flash → HTTP 503 (1.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:43 [مدل] gemini-flash-latest → HTTP 503 (1.5s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:44 [مدل] gemini-flash-lite-latest → HTTP 200 (1.0s) 
+06:38:44 [ویرایش] 3 اصلاح: Translate «گیمیفیکیشن» to plain Persian «بازی‌وارسازی»; Translate «میکرویادگیری» to plain Persian «یادگیری خرد»; Ensure consistent conversational tone and correct typography
+06:38:45 [مدل] gemini-3.5-flash → HTTP 503 (0.5s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:46 [مدل] gemini-flash-latest → HTTP 503 (0.8s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:38:46 [مدل] gemini-flash-lite-latest → HTTP 200 (0.7s) 
+06:38:46 گزارش اجرا (ready): prepared
+منابع: 7 | یافت‌شده: 228 | جدید: 189 | امتیازدهی‌شده: 40 | ردشده: 1
+منتخب: 👩‍⚕️ آموزش بالینی با بازی‌وارسازی و یادگیری خرد (امتیاز 81.5)
+https://doi.org/10.3928/00220124-20260615-02
+تصویر: card | متن کامل: False
+دلیل: Demonstrates microlearning gamification design overcoming scheduling and engagement barriers in professional environments.
+رد: THE IMPACT OF BEHAVIORAL ECONOMICS ON FINANCIAL DECISION-MAK ← این عددها در متن منبع وجود ندارند و باید حذف یا اصلاح شوند: 24

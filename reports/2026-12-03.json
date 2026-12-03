@@ -1,0 +1,66 @@
+{
+ "started": "2026-12-03T06:31:02+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 189,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "THE IMPACT OF BEHAVIORAL ECONOMICS ON FINANCIAL DECISION-MAKING AND SAVING BEHAVIOR IN THE DIGITAL ECONOMY: EMPIRICAL TRENDS AND POLICY IMPLICATIONS FROM UZBEKISTAN",
+   "reason": "این عددها در متن منبع وجود ندارند و باید حذف یا اصلاح شوند: 24"
+  }
+ ],
+ "selected": {
+  "title": "Gamification as an In Situ Educational Strategy for Nurses in the Clinical Setting",
+  "url": "https://doi.org/10.3928/00220124-20260615-02",
+  "venue": "The Journal of Continuing Education in Nursing",
+  "headline": "👩‍⚕️ آموزش بالینی با بازی‌وارسازی و یادگیری خرد",
+  "post_chars": 678,
+  "evidence_type": "field study",
+  "full_text": false
+ },
+ "score": 81.5,
+ "reason": "Demonstrates microlearning gamification design overcoming scheduling and engagement barriers in professional environments.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 45,
+ "button": {
+  "text": "🎓 آموزش گیمیفیکیشن",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-03T06:38:46+00:00",
+ "seconds": 464,
+ "llm_calls": 25
+}
