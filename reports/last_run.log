@@ -1,1 +1,45 @@
-17:00:55 [زمان‌بندی] پست پژوهشی/تحلیلی: امروز منتشر شده است
+06:30:45 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:20 [منبع] Europe PMC خطا: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)
+06:31:20 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:40 [منبع] Europe PMC: 8 مطلب (19.7s)
+06:31:41 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:50 [منبع] Europe PMC: 0 مطلب (8.4s)
+06:31:50 [منبع] OpenAlex: 7 مطلب (0.2s)
+06:32:02 [منبع] Europe PMC: 0 مطلب (11.4s)
+06:32:03 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:32:38 [منبع] Europe PMC خطا: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)
+06:32:38 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:33:13 [منبع] Europe PMC خطا: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)
+06:33:14 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:33:48 [منبع] Europe PMC خطا: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)
+06:33:48 [منبع] OpenAlex: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Europe PMC: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] OpenAlex: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Europe PMC: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] OpenAlex: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Europe PMC: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] OpenAlex: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Europe PMC: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] OpenAlex: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Europe PMC: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Crossref: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Crossref: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Crossref: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Crossref: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Nielsen Norman Group: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Yu-kai Chou Octalysis: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] MIT Sloan Management Review: رد شد (سقف زمان جمع‌آوری)
+06:33:48 [منبع] Duolingo Blog: رد شد (سقف زمان جمع‌آوری)
+06:33:54 [مدل] gemini-flash-lite-latest → HTTP 200 (5.7s) 
+06:34:01 [مدل] gemini-flash-lite-latest → HTTP 200 (7.2s) 
+06:34:30 [مدل] gemini-3.5-flash → HTTP 200 (29.4s) 
+06:34:44 [مدل] gemini-3.5-flash → HTTP 200 (13.8s) 
+06:34:44 [ویرایش] 4 اصلاح: اصلاح نیم‌فاصله در «می‌بره» در پاراگراف دوم.; حذف عبارت اضافی «به نظرم» در پاراگراف سوم برای صراحت و روانی بیشتر متن.; جایگزینی عبارت گرته‌برداری‌شده و نامأنوس «مرور ادبیات پژوهش‌های گذشته» با عبارت روان و قابل فهم «بررسی و جمع‌بندی پژوهش‌های گذشته» در پاراگراف چهارم.; حفظ دقیق کلمات کلیدی، لحن محاو
+06:34:59 [مدل] gemini-3.5-flash → HTTP 200 (14.4s) 
+06:34:59 گزارش اجرا (ready): prepared
+منابع: 7 | یافت‌شده: 63 | جدید: 39 | امتیازدهی‌شده: 39 | ردشده: 0
+منتخب: 📊 گیمیفیکیشن چطور واقعاً رفتار مشتری رو تغییر میده؟ (امتیاز 76.0)
+https://doi.org/10.1108/sjme-02-2025-0052
+تصویر: card | متن کامل: False
+دلیل: Integrative literature review providing a structured framework for gamification in customer experience.
+منابع دارای خطا: Crossref, Nielsen Norman Group, Yu-kai Chou Octalysis, MIT Sloan Management Review, Duolingo Blog

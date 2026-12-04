@@ -1,0 +1,90 @@
+{
+ "started": "2026-12-04T06:30:45+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 55,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 8,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 63,
+ "new": 39,
+ "scored": 39,
+ "rejected": [],
+ "selected": {
+  "title": "Gamification in customer experience: an integrative framework",
+  "url": "https://doi.org/10.1108/sjme-02-2025-0052",
+  "venue": "Spanish Journal of Marketing - ESIC",
+  "headline": "📊 گیمیفیکیشن چطور واقعاً رفتار مشتری رو تغییر میده؟",
+  "post_chars": 805,
+  "evidence_type": "systematic literature review",
+  "full_text": false
+ },
+ "score": 76.0,
+ "reason": "Integrative literature review providing a structured framework for gamification in customer experience.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 46,
+ "button": {
+  "text": "📚 کتابخانه‌ی معرک",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2026-12-04T06:34:59+00:00",
+ "seconds": 254,
+ "llm_calls": 5
+}
