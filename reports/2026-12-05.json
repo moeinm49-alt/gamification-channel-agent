@@ -1,0 +1,69 @@
+{
+ "started": "2026-12-05T06:30:45+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 14,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 219,
+ "new": 180,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
+   "reason": "جمله‌ی خیلی بلند هست؛ به دو جمله‌ی کوتاه تقسیمش کن; جمله‌ی خیلی بلند هست؛ به دو جمله‌ی کوتاه تقسیمش کن; کلمه‌ی قطعی‌کننده (تضمین) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  }
+ ],
+ "selected": {
+  "title": "Job Crafting and Psychological Distress: A Self-Determination Theory Perspective",
+  "url": "https://doi.org/10.3390/bs16112115",
+  "venue": "Behavioral Sciences",
+  "headline": "🧠 وقتی کارمند خودش کارش رو بازطراحی می‌کنه",
+  "post_chars": 769,
+  "evidence_type": "survey study",
+  "full_text": false
+ },
+ "score": 72.0,
+ "reason": "Connects employee job redesign directly to psychological distress reduction through SDT needs.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 47,
+ "button": {
+  "text": "💼 درخواست مشاوره",
+  "url": "https://moarek.ir/consulting/"
+ },
+ "finished": "2026-12-05T06:37:30+00:00",
+ "seconds": 405,
+ "llm_calls": 14
+}
