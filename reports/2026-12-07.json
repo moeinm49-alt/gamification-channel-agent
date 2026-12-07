@@ -1,84 +1,68 @@
 {
- "started": "2026-12-07T06:30:46+00:00",
+ "started": "2026-12-07T07:00:52+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
   "OpenAlex": {
-   "n": 79,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 95,
+   "errors": []
   },
   "Europe PMC": {
-   "n": 10,
+   "n": 22,
    "errors": [
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTP 503",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)"
    ]
   },
   "Crossref": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 32,
+   "errors": []
   },
   "Nielsen Norman Group": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Yu-kai Chou Octalysis": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 25,
+   "errors": []
   },
   "MIT Sloan Management Review": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Duolingo Blog": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 15,
+   "errors": []
   }
  },
- "collected": 88,
- "new": 59,
+ "collected": 226,
+ "new": 179,
  "scored": 40,
  "rejected": [
   {
-   "title": "EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses",
-   "reason": "کلمه‌ی تکراری زیاد: ربات؛ با کلمه‌های دیگر جایگزین کن; عبارت کلیشه‌ای/اغراق‌آمیز «نکته جالب اینجاست» حذف شود"
-  },
-  {
-   "title": "The impact of teleworking on employee idea generation: a self-determination theory perspective",
-   "reason": "language: The word «بچه‌ها» is used informally to refer to employees/adult workers, which is inappropriate and confusing in this context."
-  },
-  {
-   "title": "Data-Driven Marketing and Consumer Privacy: Implications for Digital Consumer Behavior",
-   "reason": "کلمه‌ی قطعی‌کننده (حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+   "title": "The Real Reasons Why Digital Projects Fail",
+   "reason": "حداقل دو ادعا همراه با نقل‌قول دقیق از منبع لازم است"
   }
  ],
- "selected": null,
- "score": null,
- "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
- "image": "none",
- "status": "no_post",
+ "selected": {
+  "title": "What Drives Employees to Go Beyond? Behavioral Levels of Employee Engagement and Their Motivational Conditions",
+  "url": "https://doi.org/10.61801/ouaess.2026.1.80",
+  "venue": "Ovidius University Annals Economic Sciences Series",
+  "headline": "🎯 انگیزه بیرونی یا مشارکت؟ کدوم یکی روی درگیری شغلی تأثیر بیشتری داره؟",
+  "post_chars": 711,
+  "evidence_type": "survey data",
+  "full_text": false
+ },
+ "score": 75.0,
+ "reason": "Explores motivational conditions driving employee extra-role behavior using self-determination theory.",
+ "image": "card",
+ "status": "prepared",
  "errors": [],
- "finished": "2026-12-07T06:41:14+00:00",
- "seconds": 627,
- "llm_calls": 27
+ "post_id": 49,
+ "button": {
+  "text": "📘 یادگیری قدم‌به‌قدم",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-07T07:06:18+00:00",
+ "seconds": 325,
+ "llm_calls": 21
 }
