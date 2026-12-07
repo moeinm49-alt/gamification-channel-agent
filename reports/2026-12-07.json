@@ -1,0 +1,84 @@
+{
+ "started": "2026-12-07T06:30:46+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 79,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 10,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 88,
+ "new": 59,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses",
+   "reason": "کلمه‌ی تکراری زیاد: ربات؛ با کلمه‌های دیگر جایگزین کن; عبارت کلیشه‌ای/اغراق‌آمیز «نکته جالب اینجاست» حذف شود"
+  },
+  {
+   "title": "The impact of teleworking on employee idea generation: a self-determination theory perspective",
+   "reason": "language: The word «بچه‌ها» is used informally to refer to employees/adult workers, which is inappropriate and confusing in this context."
+  },
+  {
+   "title": "Data-Driven Marketing and Consumer Privacy: Implications for Digital Consumer Behavior",
+   "reason": "کلمه‌ی قطعی‌کننده (حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  }
+ ],
+ "selected": null,
+ "score": null,
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
+ "image": "none",
+ "status": "no_post",
+ "errors": [],
+ "finished": "2026-12-07T06:41:14+00:00",
+ "seconds": 627,
+ "llm_calls": 27
+}
