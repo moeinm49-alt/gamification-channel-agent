@@ -1,0 +1,81 @@
+{
+ "started": "2026-12-08T06:30:43+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 87,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 14,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 100,
+ "new": 68,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Effective Strategies For Fostering Motivation Among Young Footballers: Implications For Coaching Practice",
+  "url": "https://proximusjournal.com/index.php/PJSSPE/article/view/431",
+  "venue": "Proximus Journal of Sports Science and Physical Education",
+  "headline": "⚽️ تمرکز روی برد یا تلاش؟ نگاهی به انگیزه‌ی بازیکنان جوان",
+  "post_chars": 535,
+  "evidence_type": "review",
+  "full_text": false
+ },
+ "score": 72.0,
+ "reason": "Practitioner-focused review on sustaining motivation through goal setting, feedback, and autonomy support in sports coaching.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 50,
+ "button": {
+  "text": "📖 منابع مطالعه‌ی بیشتر",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2026-12-08T06:37:53+00:00",
+ "seconds": 430,
+ "llm_calls": 20
+}

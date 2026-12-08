@@ -4,12 +4,12 @@
  },
  "paused": false,
  "post_now": "",
- "update_offset": 797518092,
+ "update_offset": 797518093,
  "commands_registered": true,
  "prep": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "n": {
-   "insight": 2
+   "insight": 1
   }
  },
  "commands_version": 2
