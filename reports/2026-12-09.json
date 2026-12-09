@@ -1,0 +1,77 @@
+{
+ "started": "2026-12-09T06:30:48+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 8,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 212,
+ "new": 169,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Leaderboards and Their Effects on Motivation Across Rankings: Cross-Sectional Experimental Questionnaire Study",
+   "reason": "کلمه‌ی تکراری زیاد: لیدربورد؛ با کلمه‌های دیگر جایگزین کن"
+  }
+ ],
+ "selected": {
+  "title": "Habit Learning Shapes Activity Dynamics in the Central Nucleus of the Amygdala",
+  "url": "https://doi.org/10.1523/jneurosci.0751-26.2026",
+  "venue": "Journal of Neuroscience",
+  "headline": "🧠 مغز ما چطور عادت می‌سازه؟",
+  "post_chars": 673,
+  "evidence_type": "animal experiment",
+  "full_text": false
+ },
+ "score": 77.5,
+ "reason": "Neuroscience research on how outcome feedback shapes habits in the amygdala.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 51,
+ "button": {
+  "text": "🏠 صفحه‌ی اصلی معرک",
+  "url": "https://moarek.ir/"
+ },
+ "finished": "2026-12-09T06:36:39+00:00",
+ "seconds": 350,
+ "llm_calls": 11
+}
