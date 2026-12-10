@@ -1,0 +1,87 @@
+{
+ "started": "2026-12-10T06:30:48+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 78,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 13,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 90,
+ "new": 58,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Gamification to enhance engagement in digital smoking cessation interventions: a systematic review using the octalysis framework.",
+   "reason": "کلمه‌ی قطعی‌کننده (حتماً، حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  }
+ ],
+ "selected": {
+  "title": "Kahoot! As a Tool to Enhance Learning for Business Students: The Role of Incentives, Entertainment, and Competition.",
+  "url": "https://doi.org/10.3390/bs16112194",
+  "venue": "",
+  "headline": "📊 وقتی ابزار گیمیفیکیشن واقعاً یادگیری رو جلو می‌بره",
+  "post_chars": 609,
+  "evidence_type": "quantitative study using PLS-SEM",
+  "full_text": false
+ },
+ "score": 76.0,
+ "reason": "Grounded in SDT, evaluates specific game elements like competition and incentives on student engagement.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 52,
+ "button": {
+  "text": "🔍 مقاله‌های مرتبط",
+  "url": "https://moarek.ir/blog/"
+ },
+ "finished": "2026-12-10T06:37:01+00:00",
+ "seconds": 372,
+ "llm_calls": 14
+}
