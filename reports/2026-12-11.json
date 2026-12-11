@@ -1,0 +1,74 @@
+{
+ "started": "2026-12-11T06:30:45+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 0,
+   "errors": [
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 204,
+ "new": 164,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Game Elements and Motivational Experience: A Component-Level Analysis of Gamification in Initial STEM Teacher Education",
+  "url": "https://doi.org/10.3390/higheredu5040163",
+  "venue": "Trends in Higher Education",
+  "headline": "🎮 همه المان‌های بازی کاربر رو باانگیزه نمی‌کنن",
+  "post_chars": 775,
+  "evidence_type": "exploratory correlational study",
+  "full_text": false
+ },
+ "score": 83.5,
+ "reason": "Component-level analysis of gamification features on intrinsic motivation in educational design.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 53,
+ "button": {
+  "text": "🚀 شروع یادگیری امروز",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-11T06:32:19+00:00",
+ "seconds": 94,
+ "llm_calls": 5
+}
