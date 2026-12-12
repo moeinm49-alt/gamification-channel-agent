@@ -1,23 +1,20 @@
 {
- "started": "2026-12-12T07:00:51+00:00",
+ "started": "2026-12-12T07:30:46+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
   "OpenAlex": {
-   "n": 78,
+   "n": 86,
    "errors": [
-    "زمان جمع‌آوری تمام شد",
     "زمان جمع‌آوری تمام شد"
    ]
   },
   "Europe PMC": {
-   "n": 10,
+   "n": 13,
    "errors": [
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "زمان جمع‌آوری تمام شد",
     "زمان جمع‌آوری تمام شد"
    ]
   },
@@ -55,17 +52,22 @@
    ]
   }
  },
- "collected": 87,
- "new": 55,
+ "collected": 98,
+ "new": 64,
  "scored": 40,
- "rejected": [],
+ "rejected": [
+  {
+   "title": "Optimizing Organizational Performance Through Choice Architecture and Behavioral Nudging",
+   "reason": "language: In the headline, 'نادیده‌گرفتن' (ignoring) is mistakenly used instead of 'تلنگر' or 'تلنگر رفتاری' (nudge)."
+  }
+ ],
  "selected": null,
  "score": null,
- "reason": "هیچ مطلبی به حد نصاب 70 نرسید (بهترین امتیاز: 71.5)",
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
  "image": "none",
  "status": "no_post",
  "errors": [],
- "finished": "2026-12-12T07:04:27+00:00",
- "seconds": 216,
- "llm_calls": 2
+ "finished": "2026-12-12T07:35:01+00:00",
+ "seconds": 254,
+ "llm_calls": 15
 }
