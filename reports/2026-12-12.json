@@ -1,0 +1,79 @@
+{
+ "started": "2026-12-12T06:30:45+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 78,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 13,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 90,
+ "new": 60,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Behavioral Research Through Interpretable, Dimensionality-Reduced Generative AI Embeddings (BRIDGE): A Method to Incorporate Many Real-World Stimuli in Consumer Experiments",
+   "reason": "کلمه‌ی تکراری زیاد: روی؛ با کلمه‌های دیگر جایگزین کن; این عددها در متن منبع وجود ندارند و باید حذف یا اصلاح شوند: 120, 50"
+  },
+  {
+   "title": "Behavioural economics and nudge: definition, origins and evidence",
+   "reason": "unsupported: The source does not contrast online environments with physical ones (it simply mentions 'no loss of felt autonomy in online studies', not that default effects were exclusively strong online while weak in physical environments). It reviewed specific experiments: defaults, spillover, autonomy, classrooms, dining hall.; hype: Phrases like 'زمین تا آسمون با هم فرق داره' and 'فوق‌العاده قو"
+  }
+ ],
+ "selected": null,
+ "score": null,
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
+ "image": "none",
+ "status": "no_post",
+ "errors": [],
+ "finished": "2026-12-12T06:35:38+00:00",
+ "seconds": 293,
+ "llm_calls": 12
+}
