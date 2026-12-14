@@ -1,0 +1,78 @@
+{
+ "started": "2026-12-14T06:30:46+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 4,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 208,
+ "new": 161,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "The Effect Of Loss Aversion, Confirmation Bias, And Herd Behavior In Online Loan Decision-Making Among Economics Students In Palembang City",
+   "reason": "نویسنده مطلب را رد کرد: The source is a low-quality regression study with severe methodological limitations (small sample of students, self-reported survey, vague variables) and offers no novel or actionable insights beyond generic behavioral economics concepts (loss aversion, confirmation bias, herd behavior)."
+  },
+  {
+   "title": "10,000 Hours of Play by OP Hero: Simone de Beauvoir",
+   "reason": "کلمه‌ی تکراری زیاد: ترکیب؛ با کلمه‌های دیگر جایگزین کن"
+  }
+ ],
+ "selected": {
+  "title": "10,000 Hours of Play by OP Hero: Valentina Tereshkova",
+  "url": "https://yukaichou.com/10000-hours-of-play/valentina-tereshkova-op-hero-10k-hp/",
+  "venue": "Yu-kai Chou Octalysis",
+  "headline": "🚀 چطور یک سرگرمی ساده بلیت پرواز فضایی شد؟",
+  "post_chars": 769,
+  "evidence_type": "case study",
+  "full_text": true
+ },
+ "score": 77.5,
+ "reason": "Breaks down a historical figure's journey using motivational game design frameworks.",
+ "image": "source",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 56,
+ "button": {
+  "text": "📰 تازه‌ترین مقاله‌ها",
+  "url": "https://moarek.ir/blog/"
+ },
+ "finished": "2026-12-14T06:42:14+00:00",
+ "seconds": 688,
+ "llm_calls": 15
+}
