@@ -1,0 +1,99 @@
+{
+ "started": "2026-12-15T06:30:46+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 54,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Europe PMC": {
+   "n": 9,
+   "errors": [
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Crossref": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد",
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Nielsen Norman Group": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "MIT Sloan Management Review": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  },
+  "Duolingo Blog": {
+   "n": 0,
+   "errors": [
+    "زمان جمع‌آوری تمام شد"
+   ]
+  }
+ },
+ "collected": 63,
+ "new": 32,
+ "scored": 32,
+ "rejected": [
+  {
+   "title": "Digital Marketing and Major Selection: How Persuasive Messages Spark Intrinsic Motivation",
+   "reason": "کلمه‌ی قطعی‌کننده (حتما) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  },
+  {
+   "title": "Risk perception, gain-loss evaluation, and digital investment participation: The mediating role of loss aversion in India",
+   "reason": "unsupported: The post title and text imply that loss aversion ('ترس از ضرر') directly increases investment intention ('قصد سرمایه‌گذاری رو بیشتر می‌کنه'), but loss aversion in behavioral economics is distinct from risk perception, whereas the source specifically notes that risk perception has no direct effect and only increases loss aversion, while loss aversion itself positively predicts intentio"
+  }
+ ],
+ "selected": {
+  "title": "A mixed methods study investigating the impact of gamification on medical students’ academic motivation in otolaryngology medical education",
+  "url": "https://doi.org/10.21203/rs.3.rs-11194180/v1",
+  "venue": "",
+  "headline": "🎮 چطور بازی‌سازی انگیزه درونی رو بالا می‌بره؟",
+  "post_chars": 754,
+  "evidence_type": "mixed-methods study (SIMS questionnaire + semi-structured interviews with template analysis)",
+  "full_text": false
+ },
+ "score": 73.5,
+ "reason": "Investigates how medical gamification affects intrinsic motivation and academic engagement.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 57,
+ "button": {
+  "text": "🧠 درس‌های گیمیفیکیشن",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-15T06:35:48+00:00",
+ "seconds": 302,
+ "llm_calls": 19
+}
