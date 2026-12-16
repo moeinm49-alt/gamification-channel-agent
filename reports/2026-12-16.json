@@ -1,57 +1,38 @@
 {
- "started": "2026-12-16T06:30:47+00:00",
+ "started": "2026-12-16T07:00:54+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
   "OpenAlex": {
-   "n": 54,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 94,
+   "errors": []
   },
   "Europe PMC": {
-   "n": 9,
+   "n": 16,
    "errors": [
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)"
    ]
   },
   "Crossref": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 32,
+   "errors": []
   },
   "Nielsen Norman Group": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Yu-kai Chou Octalysis": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 25,
+   "errors": []
   },
   "MIT Sloan Management Review": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Duolingo Blog": {
    "n": 0,
@@ -60,22 +41,35 @@
    ]
   }
  },
- "collected": 62,
- "new": 34,
- "scored": 34,
+ "collected": 204,
+ "new": 146,
+ "scored": 40,
  "rejected": [
   {
-   "title": "Digital Intimacy Meets Choice Architecture: How Parasocial Interaction and Digital Nudging Shape Green Attribute Evaluations and Purchase Intentions in Sportswear E-Commerce",
-   "reason": "چند کلمه‌ی کلیدی (۲ تا ۴ مورد) داخل متن با **دو ستاره** بولد شود"
+   "title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause noble à partir du cas libanais",
+   "reason": "generalization: The post generalizes the findings to government employees ('کارمندان دولت') while the source only mentions Lebanese civil servants/functionaries ('fonctionnaires libanais'), and the limitation mentions state employees broadly."
   }
  ],
- "selected": null,
- "score": null,
- "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
- "image": "none",
- "status": "no_post",
+ "selected": {
+  "title": "The Micro‐Foundations of Sustainability Reporting: A Self‐Determination Theory on ISSB Implementation",
+  "url": "https://doi.org/10.1002/bse.71490",
+  "venue": "Business Strategy and the Environment",
+  "headline": "🌱 چرا اجبار در گزارش‌دهی سازمانی جواب نمیده؟",
+  "post_chars": 807,
+  "evidence_type": "quantitative survey study (GSCA-SEM and NCA)",
+  "full_text": false
+ },
+ "score": 74.5,
+ "reason": "Strong application of SDT explaining why professionals perform superficial compliance when autonomy/competence are missing.",
+ "image": "card",
+ "status": "prepared",
  "errors": [],
- "finished": "2026-12-16T06:35:22+00:00",
- "seconds": 275,
- "llm_calls": 6
+ "post_id": 58,
+ "button": {
+  "text": "📚 کتاب‌های پیشنهادی",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2026-12-16T07:09:24+00:00",
+ "seconds": 510,
+ "llm_calls": 26
 }
