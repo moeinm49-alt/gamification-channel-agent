@@ -1,0 +1,83 @@
+{
+ "started": "2026-12-17T06:31:04+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 0,
+   "errors": [
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 204,
+ "new": 158,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Why Every High-Performing Leader Needs a Pacer",
+   "reason": "طول پست 1071 کاراکتر است و از سقف 1000 بیشتر است؛ کوتاه‌تر بنویس; چند کلمه‌ی کلیدی (۲ تا ۴ مورد) داخل متن با **دو ستاره** بولد شود; این عددها در متن منبع وجود ندارند و باید حذف یا اصلاح شوند: 25, 75"
+  },
+  {
+   "title": "When Compliance Workarounds Backfire",
+   "reason": "unsupported_application: The sentence 'به نظرم قبل از اصلاح ظاهر تجربه کاربری (UX) یا بندهای قرارداد...' introduces a personal reflection and UX design suggestion that is not present in the source text."
+  }
+ ],
+ "selected": {
+  "title": "Self-determination theory",
+  "url": "https://doi.org/10.5281/zenodo.24961219",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "headline": "🎯 چرا کاربر انگیزه نداره؟ نگاهی به تئوری خودمختاری",
+  "post_chars": 626,
+  "evidence_type": "review",
+  "full_text": false
+ },
+ "score": 76.0,
+ "reason": "Foundational overview of Self-Determination Theory by Deci and Ryan.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 59,
+ "button": {
+  "text": "🎮 سایت گیمیفیکیشن معرک",
+  "url": "https://moarek.ir/"
+ },
+ "finished": "2026-12-17T06:44:31+00:00",
+ "seconds": 807,
+ "llm_calls": 34
+}
