@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-18T06:31:05+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 226,
+ "new": 172,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "AI Workforce Motivation: A Human-Focused AI Guide",
+  "url": "https://yukaichou.com/gamification-analysis/ai-workforce-motivation/",
+  "venue": "Yu-kai Chou Octalysis",
+  "headline": "🤖 هوش مصنوعی عملکرد رو می‌بره بالا، اما انگیزه رو می‌کشه؟",
+  "post_chars": 821,
+  "evidence_type": "online experiments",
+  "full_text": true
+ },
+ "score": 83.0,
+ "reason": "Applies Yu-kai Chou's Octalysis framework to workforce motivation in the age of AI automation.",
+ "image": "source",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 60,
+ "button": {
+  "text": "✍️ مقاله‌های کاربردی",
+  "url": "https://moarek.ir/blog/"
+ },
+ "finished": "2026-12-18T06:34:18+00:00",
+ "seconds": 193,
+ "llm_calls": 5
+}
