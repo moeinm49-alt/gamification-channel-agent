@@ -1,5 +1,5 @@
 {
- "started": "2026-12-19T06:30:49+00:00",
+ "started": "2026-12-19T07:00:50+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
@@ -33,25 +33,29 @@
   }
  },
  "collected": 226,
- "new": 171,
+ "new": 169,
  "scored": 40,
- "rejected": [
-  {
-   "title": "Revisiting Self-Determination Theory in Conversational AI for Youth Mental Health: A Qualitative Study of Need-Supportive and Need-Frustrating Interactions",
-   "reason": "کلمه‌ی قطعی‌کننده (همیشه) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
-  },
-  {
-   "title": "Basic Psychological Needs as Mediators Between an Autonomy-Supportive Work Environment and Workplace Well-Being: Integrating Self-Determination Theory and the PERMA Model",
-   "reason": "causal: The phrase 'این نیازها هم روی تمام مؤلفه‌های بهزیستی شغلی اثر دارن' uses causal phrasing ('اثر دارن' / have an effect) for a cross-sectional correlational design where the source only states 'predicted'."
-  }
- ],
- "selected": null,
- "score": null,
- "reason": "مدل زبانی در دسترس نبود: سقف زمان فراخوانی مدل تمام شد (HTTP 599)",
- "image": "none",
- "status": "llm_unavailable",
+ "rejected": [],
+ "selected": {
+  "title": "An investigation of a self-determination theory based model of life skills development in youth sports.",
+  "url": "https://doi.org/10.1080/02640414.2026.2775095",
+  "venue": "",
+  "headline": "🧑‍🏫 چرا بعضی مربی‌ها بچه‌ها رو توی زندگی هم موفق‌تر می‌کنن؟",
+  "post_chars": 694,
+  "evidence_type": "field study",
+  "full_text": false
+ },
+ "score": 85.0,
+ "reason": "Directly evaluates Self-Determination Theory and autonomy support in youth development, aligning with previous posts.",
+ "image": "card",
+ "status": "prepared",
  "errors": [],
- "finished": "2026-12-19T06:52:52+00:00",
- "seconds": 1322,
- "llm_calls": 36
+ "post_id": 61,
+ "button": {
+  "text": "🎓 آموزش گیمیفیکیشن",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-19T07:03:06+00:00",
+ "seconds": 136,
+ "llm_calls": 14
 }
