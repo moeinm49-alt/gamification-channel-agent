@@ -1,0 +1,57 @@
+{
+ "started": "2026-12-19T06:30:49+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 226,
+ "new": 171,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Revisiting Self-Determination Theory in Conversational AI for Youth Mental Health: A Qualitative Study of Need-Supportive and Need-Frustrating Interactions",
+   "reason": "کلمه‌ی قطعی‌کننده (همیشه) بیشتر از شواهد منبع است؛ با عبارت محتاطانه‌تر (معمولاً، در این پژوهش…) عوض کن"
+  },
+  {
+   "title": "Basic Psychological Needs as Mediators Between an Autonomy-Supportive Work Environment and Workplace Well-Being: Integrating Self-Determination Theory and the PERMA Model",
+   "reason": "causal: The phrase 'این نیازها هم روی تمام مؤلفه‌های بهزیستی شغلی اثر دارن' uses causal phrasing ('اثر دارن' / have an effect) for a cross-sectional correlational design where the source only states 'predicted'."
+  }
+ ],
+ "selected": null,
+ "score": null,
+ "reason": "مدل زبانی در دسترس نبود: سقف زمان فراخوانی مدل تمام شد (HTTP 599)",
+ "image": "none",
+ "status": "llm_unavailable",
+ "errors": [],
+ "finished": "2026-12-19T06:52:52+00:00",
+ "seconds": 1322,
+ "llm_calls": 36
+}
