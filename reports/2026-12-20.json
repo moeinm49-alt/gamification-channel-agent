@@ -1,5 +1,5 @@
 {
- "started": "2026-12-20T07:00:48+00:00",
+ "started": "2026-12-20T07:30:46+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
@@ -13,8 +13,10 @@
     "RuntimeError: HTTP 503",
     "RuntimeError: HTTP 503",
     "RuntimeError: HTTP 503",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
     "RuntimeError: HTTP 503",
     "RuntimeError: HTTP 503",
     "RuntimeError: HTTP 503",
@@ -46,14 +48,27 @@
  "collected": 205,
  "new": 156,
  "scored": 40,
- "rejected": [],
+ "rejected": [
+  {
+   "title": "The Political Economy of Nudging",
+   "reason": "language: «هلث ملایم» یک اصطلاح نامفهوم و ترجمه اشتباه یا ابداعی است که در منبع وجود ندارد و به جای آن باید از واژه رایج «نادج» یا همان «هل دادن ملایم» استفاده می‌شد.; hype: عنوان «نادیده‌گرفته‌شده‌ترین ابزار در طراحی تصمیم» در منبع ذکر نشده و اغراق‌آمیز است."
+  },
+  {
+   "title": "Optimal Pricing over Vertically Differentiated Qualities Under Loss Aversion",
+   "reason": "unsupported: The post claims that the monopoly seller charges a lower price for the high-quality product instead of a higher price ('فروشنده انحصاری برای نسخه مرغوب‌تر، به جای رقم بالاتر، قیمت پایین‌تری می‌ذاره'), whereas the source only states that under unbundled preferences, 'the high-quality price decreases with loss aversion' (a comparative static), not that the high-quality product is priced"
+  },
+  {
+   "title": "Gamification to Support Teachers’ Self-Management: a Literature Review and Conceptual Programme",
+   "reason": "unsupported: The term 'مدیریت خودکار' (automated management) is used in the post, whereas the source refers to 'self-management' (مدیریت بر خویشتن / خودمدیریتی), which is conceptually different."
+  }
+ ],
  "selected": null,
  "score": null,
- "reason": "هیچ مطلبی به حد نصاب 70 نرسید (بهترین امتیاز: 75.5)",
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
  "image": "none",
  "status": "no_post",
  "errors": [],
- "finished": "2026-12-20T07:03:43+00:00",
- "seconds": 174,
- "llm_calls": 2
+ "finished": "2026-12-20T07:45:19+00:00",
+ "seconds": 873,
+ "llm_calls": 36
 }
