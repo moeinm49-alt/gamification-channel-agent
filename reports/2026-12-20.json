@@ -1,80 +1,59 @@
 {
- "started": "2026-12-20T06:30:48+00:00",
+ "started": "2026-12-20T07:00:48+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
   "OpenAlex": {
-   "n": 46,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 94,
+   "errors": []
   },
   "Europe PMC": {
    "n": 0,
    "errors": [
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
     "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
     "RuntimeError: HTTP 503",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
    ]
   },
   "Crossref": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 32,
+   "errors": []
   },
   "Nielsen Norman Group": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Yu-kai Chou Octalysis": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 25,
+   "errors": []
   },
   "MIT Sloan Management Review": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Duolingo Blog": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 15,
+   "errors": []
   }
  },
- "collected": 46,
- "new": 21,
- "scored": 21,
+ "collected": 205,
+ "new": 156,
+ "scored": 40,
  "rejected": [],
  "selected": null,
  "score": null,
- "reason": "هیچ مطلبی به حد نصاب 70 نرسید (بهترین امتیاز: 66.5)",
+ "reason": "هیچ مطلبی به حد نصاب 70 نرسید (بهترین امتیاز: 75.5)",
  "image": "none",
  "status": "no_post",
  "errors": [],
- "finished": "2026-12-20T06:34:00+00:00",
- "seconds": 192,
+ "finished": "2026-12-20T07:03:43+00:00",
+ "seconds": 174,
  "llm_calls": 2
 }
