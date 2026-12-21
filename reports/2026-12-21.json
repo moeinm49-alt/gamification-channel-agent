@@ -1,0 +1,65 @@
+{
+ "started": "2026-12-21T06:30:50+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 6,
+   "errors": [
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503",
+    "RuntimeError: HTTP 503"
+   ]
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 211,
+ "new": 158,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Multiple representations instruction assisted by an augmented reality-integrated textbook: enhancing students’ mental models and learning motivation in chemical bonding",
+   "reason": "عبارت کلیشه‌ای/اغراق‌آمیز «شگفت‌انگیز» حذف شود"
+  },
+  {
+   "title": "From Willingness to Engage to Demand: A Behavioral Experiment on Green Consumer Information in a Digital Product Passport",
+   "reason": "حداقل دو ادعا همراه با نقل‌قول دقیق از منبع لازم است"
+  },
+  {
+   "title": "THE ROLE OF THE TUTOR IN FOSTERING STUDENTS' INTRINSIC MOTIVATION TO LEARN AND IMPROVING ACADEMIC PERFORMANCE",
+   "reason": "causal: The post explicitly mentions correlational vs causal limitations, but the source abstract is a general examination and review of tutor roles, whereas discussing causal/correlational distinctions here introduces unnecessary methodological caveats not implied by the simple descriptive nature of the source.; unsupported: The phrase 'بررسی‌ها نشون می‌ده که نقش راهنماها در دانشگاه خیلی فراتر از"
+  }
+ ],
+ "selected": null,
+ "score": null,
+ "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
+ "image": "none",
+ "status": "no_post",
+ "errors": [],
+ "finished": "2026-12-21T06:41:14+00:00",
+ "seconds": 624,
+ "llm_calls": 33
+}
