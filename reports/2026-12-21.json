@@ -1,74 +1,61 @@
 {
- "started": "2026-12-21T07:00:55+00:00",
+ "started": "2026-12-21T07:30:46+00:00",
  "mode": "ready",
  "slot": "insight",
  "sources": {
   "OpenAlex": {
-   "n": 86,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 94,
+   "errors": []
   },
   "Europe PMC": {
-   "n": 19,
-   "errors": [
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "RuntimeError: HTTP 503",
-    "RuntimeError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 22,
+   "errors": []
   },
   "Crossref": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد",
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 32,
+   "errors": []
   },
   "Nielsen Norman Group": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Yu-kai Chou Octalysis": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 25,
+   "errors": []
   },
   "MIT Sloan Management Review": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 20,
+   "errors": []
   },
   "Duolingo Blog": {
-   "n": 0,
-   "errors": [
-    "زمان جمع‌آوری تمام شد"
-   ]
+   "n": 15,
+   "errors": []
   }
  },
- "collected": 103,
- "new": 55,
+ "collected": 226,
+ "new": 161,
  "scored": 40,
- "rejected": [
-  {
-   "title": "Online Learning Motivation and ChatGPT: A Self-Determination Theory Perspective",
-   "reason": "unsupported: The source states that 189 academics participated, but the post states the study was on 189 academics and then discusses student motivation and student responses, which introduces a mismatch/unsupported claim about the sample population's role."
-  }
- ],
- "selected": null,
- "score": null,
- "reason": "مطالب برتر در کنترل کیفیت یا کفایت متن رد شدند",
- "image": "none",
- "status": "no_post",
+ "rejected": [],
+ "selected": {
+  "title": "The Impact of Customer Loyalty Programs on Consumer Decision-Making: Evidence from Coastal Hotels in Albania",
+  "url": "https://doi.org/10.15157/qr.2026.4.1.154-161",
+  "venue": "Quanta Research",
+  "headline": "🏨 برنامه‌های وفاداری واقعاً روی انتخاب مشتری تأثیر می‌ذارن؟",
+  "post_chars": 589,
+  "evidence_type": "quantitative research design",
+  "full_text": false
+ },
+ "score": 73.0,
+ "reason": "Quantifies loyalty program impact on consumer decision-making and repeat intent in hospitality.",
+ "image": "card",
+ "status": "prepared",
  "errors": [],
- "finished": "2026-12-21T07:09:01+00:00",
- "seconds": 486,
- "llm_calls": 14
+ "post_id": 63,
+ "button": {
+  "text": "🤝 مشاوره‌ی گیمیفیکیشن",
+  "url": "https://moarek.ir/consulting/"
+ },
+ "finished": "2026-12-21T07:33:03+00:00",
+ "seconds": 137,
+ "llm_calls": 15
 }
