@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-23T06:30:48+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 31,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 225,
+ "new": 160,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Psychological pathways linking gamification to perceived student fitness: the serial mediating roles of flow experience and exercise adherence.",
+  "url": "https://doi.org/10.3389/fpsyg.2026.2012329",
+  "venue": "",
+  "headline": "🏃 چطور گیمیفیکیشن ورزش رو واسه دانشجوها مؤثرتر می‌کنه؟",
+  "post_chars": 710,
+  "evidence_type": "cross-sectional survey",
+  "full_text": false
+ },
+ "score": 86.0,
+ "reason": "Strong empirical paper linking gamification to perceived fitness through flow state and adherence serial pathways.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 65,
+ "button": {
+  "text": "📘 یادگیری قدم‌به‌قدم",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-23T06:37:19+00:00",
+ "seconds": 390,
+ "llm_calls": 14
+}
