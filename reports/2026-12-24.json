@@ -1,0 +1,67 @@
+{
+ "started": "2026-12-24T06:31:04+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 54,
+   "errors": [
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429"
+   ]
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 187,
+ "new": 136,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Behaviour-Driven Gamification Design Framework (BGDF) for Supporting Learner Motivation in Digital Learning Environments",
+  "url": "https://doi.org/10.71086/iajse/v13i4/iajse13157",
+  "venue": "International Academic Journal of Science and Engineering",
+  "headline": "📐 طراحی گیمیفیکیشن آموزشی با یه چارچوب تازه",
+  "post_chars": 666,
+  "evidence_type": "field study",
+  "full_text": false
+ },
+ "score": 81.5,
+ "reason": "Proposes a systematic framework connecting game elements to learner needs and target behaviors for digital learning.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 66,
+ "button": {
+  "text": "📖 منابع مطالعه‌ی بیشتر",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2026-12-24T06:35:55+00:00",
+ "seconds": 290,
+ "llm_calls": 11
+}
