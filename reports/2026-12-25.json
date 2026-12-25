@@ -1,0 +1,77 @@
+{
+ "started": "2026-12-25T06:30:48+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 16,
+   "errors": [
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429",
+    "RuntimeError: HTTP 429"
+   ]
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 148,
+ "new": 114,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "THE EFFECT OF GAMIFICATION ON UNIVERSITY STUDENTS’ LEARNING MOTIVATION Balancing Intrinsic and Extrinsic Motivators",
+   "reason": "چند کلمه‌ی کلیدی (۲ تا ۴ مورد) داخل متن با **دو ستاره** بولد شود"
+  }
+ ],
+ "selected": {
+  "title": "Is HR Tech Undermining Your Strategy?",
+  "url": "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/",
+  "venue": "MIT Sloan Management Review",
+  "headline": "⚙️ وقتی ابزارهای منابع انسانی علیه استراتژی میشن",
+  "post_chars": 831,
+  "evidence_type": "expert opinion",
+  "full_text": true
+ },
+ "score": 75.5,
+ "reason": "Analyzes how HR tech impacts the employee life cycle, though leans slightly managerial.",
+ "image": "source",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 67,
+ "button": {
+  "text": "🎯 طراحی اختصاصی",
+  "url": "https://moarek.ir/consulting/"
+ },
+ "finished": "2026-12-25T06:36:55+00:00",
+ "seconds": 366,
+ "llm_calls": 20
+}
