@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-26T06:30:48+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 226,
+ "new": 161,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "What Is Behavioral Design? A Practitioner’s Definition",
+  "url": "https://yukaichou.com/gamification-analysis/what-is-behavioral-design/",
+  "venue": "Yu-kai Chou Octalysis",
+  "headline": "🧪 نادج واقعاً چقدر اثر داره؟",
+  "post_chars": 778,
+  "evidence_type": "field study",
+  "full_text": true
+ },
+ "score": 85.5,
+ "reason": "Provides a direct practitioner definition and framework breakdown of behavioral design and human-focused systems.",
+ "image": "source",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 68,
+ "button": {
+  "text": "🔍 مقاله‌های مرتبط",
+  "url": "https://moarek.ir/blog/"
+ },
+ "finished": "2026-12-26T06:32:44+00:00",
+ "seconds": 115,
+ "llm_calls": 5
+}
