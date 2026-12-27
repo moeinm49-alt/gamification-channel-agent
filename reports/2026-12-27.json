@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-27T06:31:10+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 94,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 226,
+ "new": 161,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Gamification of dermatology diagnostics training: a nationwide, randomized controlled trial of 34 556 cases.",
+  "url": "https://doi.org/10.1093/ced/llag384",
+  "venue": "",
+  "headline": "📊 لیدربورد بازی‌سازی: تمرین بیشتر، یا فقط رقابت برای رتبه؟",
+  "post_chars": 666,
+  "evidence_type": "randomized experiment",
+  "full_text": false
+ },
+ "score": 89.0,
+ "reason": "Massive scale RCT on leaderboard gamification for training provides exceptional, actionable evidence.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 69,
+ "button": {
+  "text": "🚀 شروع یادگیری امروز",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-27T06:35:16+00:00",
+ "seconds": 246,
+ "llm_calls": 11
+}
