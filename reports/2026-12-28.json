@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-28T06:31:02+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 166,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Motivation and Engagement in Metaverse Classrooms: A Self-determination Theory-based Perspective",
+  "url": "https://doi.org/10.17705/1cais.05933",
+  "venue": "AIS Electronic Library (AISeL)",
+  "headline": "🥽 کلاس‌های متاورسی و خطای یکسان‌انگاری انگیزه‌ها",
+  "post_chars": 611,
+  "evidence_type": "comparative survey",
+  "full_text": false
+ },
+ "score": 70.5,
+ "reason": "Applies Self-Determination Theory (autonomy, relatedness, competence) to novel learning environments.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 70,
+ "button": {
+  "text": "🔖 کتاب‌های گیمیفیکیشن",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2026-12-28T06:36:58+00:00",
+ "seconds": 356,
+ "llm_calls": 9
+}
