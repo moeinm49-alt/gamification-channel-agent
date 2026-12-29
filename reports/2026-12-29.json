@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-29T06:30:53+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 164,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Gamification Across Business Contexts: A Structured Review of Brand and Workplace Research",
+  "url": "https://doi.org/10.5171/2026.4826826",
+  "venue": "Communications of International Proceedings",
+  "headline": "🏢 امتیاز و لیدربرد؛ ابزار بازاریابی یا حس کنترل توی محیط کار؟",
+  "post_chars": 780,
+  "evidence_type": "review",
+  "full_text": false
+ },
+ "score": 80.5,
+ "reason": "Structured review comparing consumer-facing and workplace gamification, excellent for cross-context insights.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 71,
+ "button": {
+  "text": "💼 درخواست مشاوره",
+  "url": "https://moarek.ir/consulting/"
+ },
+ "finished": "2026-12-29T06:37:29+00:00",
+ "seconds": 395,
+ "llm_calls": 27
+}

@@ -1,1 +1,69 @@
-19:21:15 [زمان‌بندی] پست پژوهشی/تحلیلی: امروز منتشر شده است
+06:30:53 [منبع] OpenAlex: 8 مطلب (0.2s)
+06:30:56 [منبع] Europe PMC: 8 مطلب (2.6s)
+06:30:57 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:30:59 [منبع] Europe PMC: 8 مطلب (2.2s)
+06:31:00 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:03 [منبع] Europe PMC: 0 مطلب (2.1s)
+06:31:03 [منبع] OpenAlex: 7 مطلب (0.4s)
+06:31:06 [منبع] Europe PMC: 0 مطلب (1.9s)
+06:31:06 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:08 [منبع] Europe PMC: 0 مطلب (1.9s)
+06:31:09 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:31:12 [منبع] Europe PMC: 1 مطلب (2.5s)
+06:31:12 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:31:18 [منبع] Europe PMC: 1 مطلب (4.8s)
+06:31:18 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:31:22 [منبع] Europe PMC: 0 مطلب (3.6s)
+06:31:23 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:29 [منبع] Europe PMC: 3 مطلب (5.8s)
+06:31:30 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:31 [منبع] Europe PMC: 0 مطلب (1.6s)
+06:31:32 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:33 [منبع] Europe PMC: 1 مطلب (0.8s)
+06:31:34 [منبع] OpenAlex: 8 مطلب (0.3s)
+06:31:37 [منبع] Europe PMC: 0 مطلب (2.6s)
+06:31:42 [منبع] Crossref: 8 مطلب (5.1s)
+06:31:47 [منبع] Crossref: 8 مطلب (4.9s)
+06:31:54 [منبع] Crossref: 8 مطلب (6.5s)
+06:31:59 [منبع] Crossref: 8 مطلب (4.0s)
+06:31:59 [منبع] Nielsen Norman Group: 20 مطلب (0.3s)
+06:32:00 [منبع] Yu-kai Chou Octalysis: 25 مطلب (0.3s)
+06:32:00 [منبع] MIT Sloan Management Review: 20 مطلب (0.3s)
+06:32:01 [منبع] Duolingo Blog: 15 مطلب (0.2s)
+06:32:07 [مدل] gemini-flash-lite-latest → HTTP 200 (5.6s) 
+06:32:14 [مدل] gemini-flash-lite-latest → HTTP 200 (7.5s) 
+06:32:30 [مدل] gemini-flash-lite-latest → HTTP 200 (15.6s) 
+06:32:37 [مدل] gemini-3.5-flash-lite → HTTP 200 (7.4s) 
+06:32:40 [مدل] gemini-3.5-flash → HTTP 503 (2.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:32:43 [مدل] gemini-flash-latest → HTTP 503 (2.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:32:44 [مدل] gemini-flash-lite-latest → HTTP 503 (0.9s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:32:45 [مدل] gemini-3.5-flash-lite → HTTP 503 (1.1s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:32:45 [مدل] همه‌ی مدل‌ها شلوغ‌اند؛ 20 ثانیه صبر و دور 2
+06:33:06 [مدل] gemini-3.5-flash → HTTP 503 (1.2s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:08 [مدل] gemini-flash-latest → HTTP 503 (1.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:10 [مدل] gemini-flash-lite-latest → HTTP 503 (2.8s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:12 [مدل] gemini-3.5-flash-lite → HTTP 503 (1.2s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:33:12 [مدل] همه‌ی مدل‌ها شلوغ‌اند؛ 45 ثانیه صبر و دور 3
+06:34:19 [مدل] gemini-3.5-flash → HTTP 503 (22.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:20 [مدل] gemini-flash-latest → HTTP 503 (1.1s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:25 [مدل] gemini-flash-lite-latest → HTTP 200 (4.2s) 
+06:34:25 [مدل] gemini-flash-lite-latest → HTTP 503 (0.8s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:27 [مدل] gemini-3.5-flash-lite → HTTP 503 (1.6s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:34:27 [مدل] همه‌ی مدل‌ها شلوغ‌اند؛ 90 ثانیه صبر و دور 4
+06:35:58 [مدل] gemini-3.5-flash → HTTP 503 (0.7s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:35:59 [مدل] gemini-flash-latest → HTTP 503 (1.1s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:36:01 [مدل] gemini-flash-lite-latest → HTTP 200 (2.4s) 
+06:36:02 [مدل] gemini-3.5-flash → HTTP 503 (0.4s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:36:06 [مدل] gemini-flash-latest → HTTP 503 (4.0s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:36:11 [مدل] gemini-flash-lite-latest → HTTP 200 (5.1s) 
+06:36:11 [ویرایش] 3 اصلاح: تغییر «می‌دهند» به «می‌دن» و «می‌کنند» به «می‌کنن» برای حفظ لحن محاوره‌ای یکدست; اصلاح «همه‌جا» به «همه جا» و «نشان می‌دهند» به «نشون می‌دن»; تغییر «تو» به جای «توی» در برخی جاها و اصلاح فرم‌های رسمی به محاوره‌ای مثل «دارد» به «داره» (در صورت وجود) یا «است» به «ـه»
+06:36:11 [مدل] gemini-3.5-flash → HTTP 503 (0.5s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:37:26 [مدل] gemini-flash-latest → HTTP 599 (75.1s) ReadTimeout
+06:37:27 [مدل] gemini-flash-lite-latest → HTTP 503 (0.5s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:37:29 [مدل] gemini-3.5-flash-lite → HTTP 200 (1.8s) 
+06:37:29 گزارش اجرا (ready): prepared
+منابع: 7 | یافت‌شده: 228 | جدید: 164 | امتیازدهی‌شده: 40 | ردشده: 0
+منتخب: 🏢 امتیاز و لیدربرد؛ ابزار بازاریابی یا حس کنترل توی محیط کار؟ (امتیاز 80.5)
+https://doi.org/10.5171/2026.4826826
+تصویر: card | متن کامل: False
+دلیل: Structured review comparing consumer-facing and workplace gamification, excellent for cross-context insights.
