@@ -1,0 +1,61 @@
+{
+ "started": "2026-12-31T06:30:55+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 165,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "The Usage Effects, Effect Modifiers, and Experiences of a Web-Based App for Healthy Habit Formation in Adults: Exploratory Analysis of a Quasi-Experimental Real-World Intervention",
+  "url": "https://doi.org/10.2196/84076",
+  "venue": "JMIR mhealth and uhealth",
+  "headline": "📱 ثبت عادت چقدر روی تغییر رفتار واقعی اثر داره؟",
+  "post_chars": 773,
+  "evidence_type": "quasi-experimental real-world intervention (pre-post study without control group)",
+  "full_text": false
+ },
+ "score": 87.0,
+ "reason": "Exploratory analysis of a real-world web app designed to support healthy habit formation, providing solid evidence on habit mechanics.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 73,
+ "button": {
+  "text": "🧠 درس‌های گیمیفیکیشن",
+  "url": "https://moarek.ir/gamification-training/"
+ },
+ "finished": "2026-12-31T06:35:18+00:00",
+ "seconds": 263,
+ "llm_calls": 11
+}

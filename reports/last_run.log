@@ -1,1 +1,52 @@
-17:00:55 [زمان‌بندی] پست پژوهشی/تحلیلی: امروز منتشر شده است
+06:30:55 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:01 [منبع] Europe PMC: 8 مطلب (5.5s)
+06:31:02 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:14 [منبع] Europe PMC: 8 مطلب (11.5s)
+06:31:14 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:17 [منبع] Europe PMC: 0 مطلب (2.0s)
+06:31:17 [منبع] OpenAlex: 7 مطلب (0.4s)
+06:31:19 [منبع] Europe PMC: 0 مطلب (1.4s)
+06:31:20 [منبع] OpenAlex: 8 مطلب (0.6s)
+06:31:23 [منبع] Europe PMC: 0 مطلب (2.5s)
+06:31:23 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:25 [منبع] Europe PMC: 1 مطلب (1.6s)
+06:31:26 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:31 [منبع] Europe PMC: 1 مطلب (4.7s)
+06:31:32 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:33 [منبع] Europe PMC: 0 مطلب (1.1s)
+06:31:34 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:38 [منبع] Europe PMC: 3 مطلب (3.6s)
+06:31:38 [منبع] OpenAlex: 8 مطلب (0.4s)
+06:31:40 [منبع] Europe PMC: 0 مطلب (1.6s)
+06:31:41 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:46 [منبع] Europe PMC: 1 مطلب (5.0s)
+06:31:47 [منبع] OpenAlex: 8 مطلب (0.5s)
+06:31:48 [منبع] Europe PMC: 0 مطلب (1.0s)
+06:31:51 [منبع] Crossref: 8 مطلب (2.5s)
+06:31:58 [منبع] Crossref: 8 مطلب (6.7s)
+06:32:03 [منبع] Crossref: 8 مطلب (4.2s)
+06:32:09 [منبع] Crossref: 8 مطلب (5.6s)
+06:32:09 [منبع] Nielsen Norman Group: 20 مطلب (0.4s)
+06:32:10 [منبع] Yu-kai Chou Octalysis: 25 مطلب (0.5s)
+06:32:11 [منبع] MIT Sloan Management Review: 20 مطلب (0.2s)
+06:32:11 [منبع] Duolingo Blog: 15 مطلب (0.2s)
+06:32:19 [مدل] gemini-flash-lite-latest → HTTP 200 (7.7s) 
+06:32:35 [مدل] gemini-flash-lite-latest → HTTP 200 (16.4s) 
+06:32:55 [مدل] gemini-3.5-flash → HTTP 200 (19.4s) 
+06:33:15 [مدل] gemini-3.5-flash → HTTP 200 (20.5s) 
+06:33:15 [ویرایش] 6 اصلاح: تغییر حرف اضافه «در» به «توی» در تیتر برای یکدست‌سازی لحن محاوره‌ای.; اصلاح تطابق فعل و فاعل: «برنامه‌های... فکر می‌کنه» به «فکر می‌کنن» و «بذاره» به «بذارن».; جایگزینی واژه نامفهوم/تخصصی «میانه» با «میانگین» در این context برای فهم سریع‌تر مدیران.; روان‌سازی اصطلاح گرته‌برداری‌شده «عادت‌های ریز» به
+06:33:53 [مدل] gemini-3.5-flash → HTTP 200 (37.3s) 
+06:35:08 [مدل] gemini-3.5-flash → HTTP 599 (75.1s) ReadTimeout
+06:35:10 [مدل] gemini-flash-latest → HTTP 503 (1.8s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:35:14 [مدل] gemini-flash-lite-latest → HTTP 200 (4.5s) 
+06:35:14 [ویرایش] 4 اصلاح: اصلاح «طراحی عادت» به «ساخت عادت» برای روانی بیشتر در گفتار; تغییر «نظارت روی» به «پیگیری» جهت بهبود لحن محاوره‌ای; اصلاح «بهبود بده» به «بهتر کنه» برای حفظ یکدستی لحن محاوره‌ای در سراسر متن; اصلاح «نفر دعوت‌شده» و روانی ساختار جمله آخر
+06:35:14 [مدل] gemini-3.5-flash → HTTP 429 (0.1s) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to | quota=GenerateRequestsPerDayPerProjec
+06:35:14 [مدل] سهمیه‌ی روزانه‌ی gemini-3.5-flash تمام شده؛ امروز کنار گذاشته شد
+06:35:18 [مدل] gemini-flash-latest → HTTP 503 (3.4s) This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+06:35:18 [مدل] gemini-flash-lite-latest → HTTP 200 (0.8s) 
+06:35:18 گزارش اجرا (ready): prepared
+منابع: 7 | یافت‌شده: 228 | جدید: 165 | امتیازدهی‌شده: 40 | ردشده: 0
+منتخب: 📱 ثبت عادت چقدر روی تغییر رفتار واقعی اثر داره؟ (امتیاز 87.0)
+https://doi.org/10.2196/84076
+تصویر: card | متن کامل: False
+دلیل: Exploratory analysis of a real-world web app designed to support healthy habit formation, providing solid evidence on habit mechanics.
