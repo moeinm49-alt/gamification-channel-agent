@@ -1,0 +1,66 @@
+{
+ "started": "2027-01-01T06:30:50+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 169,
+ "scored": 40,
+ "rejected": [
+  {
+   "title": "Formation and Cultivation of Students' Learning Interest from Self-Determination Theory",
+   "reason": "چند کلمه‌ی کلیدی (۲ تا ۴ مورد) داخل متن با **دو ستاره** بولد شود"
+  }
+ ],
+ "selected": {
+  "title": "Evolutionary Game Behavior of Stakeholders in Existing Building EMC Based on Prospect Theory and Policy Incentives",
+  "url": "https://doi.org/10.3390/su18168058",
+  "venue": "Sustainability",
+  "headline": "⚡️ چرا افزایش بودجه و سوبسید همیشه جواب نمی‌ده؟",
+  "post_chars": 717,
+  "evidence_type": "tripartite evolutionary game model and simulations",
+  "full_text": false
+ },
+ "score": 74.5,
+ "reason": "Applies prospect theory to model how subjective cognitive biases affect policy incentives and stakeholder interactions.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 74,
+ "button": {
+  "text": "📚 کتاب‌های پیشنهادی",
+  "url": "https://moarek.ir/product-category/library/"
+ },
+ "finished": "2027-01-01T06:33:07+00:00",
+ "seconds": 137,
+ "llm_calls": 9
+}
