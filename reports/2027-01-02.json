@@ -1,0 +1,61 @@
+{
+ "started": "2027-01-02T06:31:01+00:00",
+ "mode": "ready",
+ "slot": "insight",
+ "sources": {
+  "OpenAlex": {
+   "n": 95,
+   "errors": []
+  },
+  "Europe PMC": {
+   "n": 22,
+   "errors": []
+  },
+  "Crossref": {
+   "n": 32,
+   "errors": []
+  },
+  "Nielsen Norman Group": {
+   "n": 20,
+   "errors": []
+  },
+  "Yu-kai Chou Octalysis": {
+   "n": 25,
+   "errors": []
+  },
+  "MIT Sloan Management Review": {
+   "n": 20,
+   "errors": []
+  },
+  "Duolingo Blog": {
+   "n": 15,
+   "errors": []
+  }
+ },
+ "collected": 228,
+ "new": 167,
+ "scored": 40,
+ "rejected": [],
+ "selected": {
+  "title": "Effects of gamification-based exercise interventions on physical activity level, functional capacity, and quality of life in patients with cardiovascular and pulmonary diseases: a systematic review and meta-analysis.",
+  "url": "https://doi.org/10.31744/einstein_journal/2026rw2191",
+  "venue": "",
+  "headline": "❤️ تأثیر گیمیفیکیشن روی فعالیت بدنی بیماران قلبی",
+  "post_chars": 567,
+  "evidence_type": "review",
+  "full_text": true
+ },
+ "score": 77.0,
+ "reason": "A systematic review and meta-analysis evaluating gamified exercise interventions for health outcomes.",
+ "image": "card",
+ "status": "prepared",
+ "errors": [],
+ "post_id": 75,
+ "button": {
+  "text": "✨ ورود به سایت معرک",
+  "url": "https://moarek.ir/"
+ },
+ "finished": "2027-01-02T06:37:28+00:00",
+ "seconds": 386,
+ "llm_calls": 11
+}
